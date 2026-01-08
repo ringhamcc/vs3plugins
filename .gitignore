@@ -1,0 +1,56 @@
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+
+# C++ build artifacts
+build/
+Build/
+Builds/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# JUCE specific
+JuceLibraryCode/
+*.jucer.bak
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.cmake
+!CMakeLists.txt
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vs/
+
+# Debug/Release builds
+Debug/
+Release/
+x64/
+x86/
